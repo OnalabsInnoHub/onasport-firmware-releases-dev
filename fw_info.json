@@ -132,6 +132,13 @@
       "variant": "development",
       "md5sum": "d7e3a3629209636ee34cabada596bc53",
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.0.1-diag_w1.sfb"
+    },
+    {
+      "version": "4.0.1-diag_w1",
+      "description": "W1 inspection build (head of diag/SFR-463-w1-inspection = SFD-1559 head + diagnostics only, no SFR-463 fix): Sweat Rate characteristic carries W1 cartridge-sense voltage (V), Sweat Loss carries raw capacitance period. Diagnostic image, not a release",
+      "variant": "production",
+      "md5sum": "2a1b911f2660ad584bef3e3584580269",
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_core-4.0.1-diag_w1.sfb"
     }
   ]
 }
