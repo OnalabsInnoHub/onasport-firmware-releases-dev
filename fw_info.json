@@ -174,6 +174,13 @@
       "variant": "development",
       "md5sum": "9355bdd286d978203438e31042c7959d",
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-malf-None.sfb"
+    },
+    {
+      "version": "4.1.0-dev463-onas00",
+      "description": "SFR-463 deterministic pre-check test build (4.1.0-dev463-onas00): cartridge type Onas (onas00), no flags. Pre-check outcome is forced from this version string; not a release",
+      "variant": "development",
+      "md5sum": "91ed54af799b8d2cc0efa4968969c813",
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-onas00.sfb"
     }
   ]
 }
