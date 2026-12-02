@@ -141,13 +141,6 @@
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_core-4.0.1-diag_w1.sfb"
     },
     {
-      "version": "4.1.0-dev463-malf-onas10",
-      "description": "SFR-463 deterministic pre-check test build (4.1.0-dev463-malf-onas10): device malfunction, cartridge type Onas10. Pre-check outcome is forced from this version string; not a release",
-      "variant": "development",
-      "md5sum": "6012c9c68d5ac4e3aa1879e155056e6e",
-      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-malf-onas10.sfb"
-    },
-    {
       "version": "4.1.0-dev463-onas10",
       "description": "SFR-463 deterministic pre-check test build (4.1.0-dev463-onas10): cartridge type Onas10, no flags. Pre-check outcome is forced from this version string; not a release",
       "variant": "development",
@@ -181,6 +174,13 @@
       "variant": "development",
       "md5sum": "006c2db94acde4ba5657379c82762cd7",
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-noCart-onas10.sfb"
+    },
+    {
+      "version": "4.1.0-dev463-malf-onas10",
+      "description": "SFR-463 deterministic pre-check test build (4.1.0-dev463-malf-onas10): device malfunction, cartridge type Onas10. Pre-check outcome is forced from this version string; not a release",
+      "variant": "development",
+      "md5sum": "663286b3fed11a352c5cc193ce85ebc7",
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-malf-onas10.sfb"
     }
   ]
 }
