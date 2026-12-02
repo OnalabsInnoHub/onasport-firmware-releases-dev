@@ -139,6 +139,13 @@
       "variant": "production",
       "md5sum": "24cb108c2af21836e1de734716558cfb",
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_core-4.0.1-diag_w1.sfb"
+    },
+    {
+      "version": "4.1.0-dev463-noCart-onas10",
+      "description": "SFR-463 deterministic pre-check test build (4.1.0-dev463-noCart-onas10): no-cartridge status bit set, cartridge type Onas10. Pre-check outcome is forced from this version string; not a release",
+      "variant": "development",
+      "md5sum": "e9544e70a432270b07ce7b47c7a5b0c6",
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev463-noCart-onas10.sfb"
     }
   ]
 }
