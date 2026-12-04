@@ -166,14 +166,14 @@
       "description": "4.1.0-rc0",
       "variant": "development",
       "md5sum": "de0f18d828bb21fd1e9ed0c860213a17",
-      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.1.0-dev47348548555.sfb"
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_base-4.1.0-dev47348548555.sfb"
     },
     {
       "version": "4.1.0-dev47348548555",
       "description": "4.1.0-rc0",
       "variant": "production",
       "md5sum": "23591c02725ab7a7f8450b4339323651",
-      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_core-4.1.0-dev47348548555.sfb"
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_base-4.1.0-dev47348548555.sfb"
     }
   ]
 }
