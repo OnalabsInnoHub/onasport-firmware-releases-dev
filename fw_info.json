@@ -188,6 +188,13 @@
       "variant": "production",
       "md5sum": "2fad22d50077e6731ef10b106f308b1f",
       "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/Onasport_base-4.1.0-dev46009677320.sfb"
+    },
+    {
+      "version": "4.0.0-we1_testMode",
+      "description": "DEVR-69 WIP build (wip/DEVR-69-we1-testMode, 32856429): in test mode the 1 s potentiostat reading comes from WE1 (AIN2) instead of WE2, sent as the raw ADC voltage in V in the sweat-lactate field (no nA conversion). For raw-data evaluation only; not a release",
+      "variant": "development",
+      "md5sum": "497cbbb543a29ab1eb13fcbf0b06756f",
+      "url": "https://github.com/OnalabsInnoHub/onasport-firmware-releases-dev/raw/refs/heads/main/DEV_Onasport_core-4.0.0-we1_testMode.sfb"
     }
   ]
 }
